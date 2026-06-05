@@ -4,7 +4,7 @@ Je suis étudiant en **BUT Informatique** à l'**Université de Strasbourg**.
 
 ## Mes projets
 
-Si dessous vous retrouverai certains de mes projets de code. Les premiers sont des projets réalisé pendant le BUT Informatique.
+Ci-dessous vous retrouverez certains de mes projets de code. Les premiers sont des projets réalisés pendant le BUT Informatique.
 Les autres sont des projets personnels.
 
 ## 🛠️ Compétences & Outils
