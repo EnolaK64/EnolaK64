@@ -2,6 +2,11 @@
 
 Je suis étudiant en **BUT Informatique** à l'**Université de Strasbourg**.
 
+## Mes projets
+
+Si dessous vous retrouverai certains de mes projets de code. Les premiers sont des projets réalisé pendant le BUT Informatique.
+Les restant sont des projets personnels
+
 ## 🛠️ Compétences & Outils
 
 J'ai découvert énormement de nouvelles choses durant mon BUT.
@@ -22,4 +27,4 @@ J'ai découvert énormement de nouvelles choses durant mon BUT.
 
 ## Parcours en BUT
 
-Durant bon BUT j'ai également appris à géré des projets et m'organiser en équipes.
+Durant mon BUT j'ai également appris à gérer des projets et m'organiser en équipes.
