@@ -17,7 +17,7 @@ J'ai découvert énormement de nouvelles choses durant mon BUT.
 ![JavaScript](https://img.shields.io/badge/Java-orange?style=flat&logo=openjdk&logoColor=black)
 ![Java](https://img.shields.io/badge/JavaScript-339933?style=flat&logo=node.js&logoColor=white)
 ![C](https://img.shields.io/badge/C-a6b8cb?style=flat&logo=C&logoColor=white)
-![Godot](https://img.shields.io/badge/C-498bbe?style=flat&logo=godotengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-498bbe?style=flat&logo=godotengine&logoColor=white)
 
 ### Environnement préféré
 
