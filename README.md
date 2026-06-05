@@ -1,16 +1,25 @@
-## Hi there 👋
+# Salut ! Moi c'est EnolaK
 
-<!--
-**EnolaK64/EnolaK64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis étudiant en **BUT Informatique** à l'**Université de Strasbourg**.
 
-Here are some ideas to get you started:
+## 🛠️ Compétences & Outils
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+J'ai découvert énormement de nouvelles choses durant mon BUT.
+
+### Langages préféré
+
+![JavaScript](https://img.shields.io/badge/Java-orange?style=flat&logo=openjdk&logoColor=black)
+![Java](https://img.shields.io/badge/JavaScript-339933?style=flat&logo=node.js&logoColor=white)
+![C](https://img.shields.io/badge/C-a6b8cb?style=flat&logo=C&logoColor=white)
+![Godot](https://img.shields.io/badge/C-498bbe?style=flat&logo=godotengine&logoColor=white)
+
+### Environnement préféré
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-red?style=flat&logo=debian&logoColor=black)
+![GNU](https://img.shields.io/badge/GNU-lightgrey.svg?style=flat&logo=gnu&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4eaa25.svg?style=flat&logo=gnubash&logoColor=black)
+
+## Parcours en BUT
+
+Durant bon BUT j'ai également appris à géré des projets et m'organiser en équipes.
