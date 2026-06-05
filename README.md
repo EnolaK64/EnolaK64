@@ -6,6 +6,7 @@ Je suis étudiant en **BUT Informatique** à l'**Université de Strasbourg**.
 
 Ci-dessous vous retrouverez certains de mes projets de code. Les premiers sont des projets réalisés pendant le BUT Informatique.
 Les autres sont des projets personnels.
+Mes projets personnels regroupe deux jeux JavaScript, **flashType** pour la dactylographie et **hangmanGame** pour le pendu, ainsi que **mapify**, un convertisseur d'images en cartes Minecraft.
 
 ## 🛠️ Compétences & Outils
 
